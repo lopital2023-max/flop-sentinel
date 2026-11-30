@@ -1,9 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T10:39:30.698Z",
-  "observationCount": 91,
-  "eventCount": 61,
+  "generatedAt": "2026-11-30T11:53:05.385Z",
+  "observationCount": 92,
+  "eventCount": 62,
   "events": [
+    {
+      "id": "2026-11-30T11:53:05.385Z:flop-github-repos",
+      "observedAt": "2026-11-30T11:53:05.385Z",
+      "sourceId": "flop-github-repos",
+      "sourceUrl": "https://api.github.com/orgs/flop-labs/repos?per_page=100&type=public",
+      "kind": "source-change",
+      "severity": "notice",
+      "summary": [
+        "Updated repositories: network."
+      ],
+      "sha256": "d806e36879634babcffb0a7cc28a5db0c3e563931e4832ea6b9eda78c7093f6d"
+    },
     {
       "id": "2026-11-29T10:39:30.698Z:flop-github-repos",
       "observedAt": "2026-11-29T10:39:30.698Z",
