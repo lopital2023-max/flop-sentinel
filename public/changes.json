@@ -1,9 +1,33 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T11:53:05.385Z",
-  "observationCount": 92,
-  "eventCount": 62,
+  "generatedAt": "2026-12-01T19:33:47.000Z",
+  "observationCount": 93,
+  "eventCount": 64,
   "events": [
+    {
+      "id": "2026-12-01T19:33:47.000Z:flop-site",
+      "observedAt": "2026-12-01T19:33:47.000Z",
+      "sourceId": "flop-site",
+      "sourceUrl": "https://flop.finance/",
+      "kind": "source-change",
+      "severity": "notice",
+      "summary": [
+        "The normalized content hash changed."
+      ],
+      "sha256": "faa664d406cb58358c27600cce409f258caf6fa169c782d0266ce0c464991a97"
+    },
+    {
+      "id": "2026-12-01T19:33:47.000Z:flop-github-repos",
+      "observedAt": "2026-12-01T19:33:47.000Z",
+      "sourceId": "flop-github-repos",
+      "sourceUrl": "https://api.github.com/orgs/flop-labs/repos?per_page=100&type=public",
+      "kind": "source-change",
+      "severity": "notice",
+      "summary": [
+        "Updated repositories: network."
+      ],
+      "sha256": "f09ab5ba0b2ba74a75d7f23b6d29a98a8bd48f9cfe79de714a58aa8b66a3448f"
+    },
     {
       "id": "2026-11-30T11:53:05.385Z:flop-github-repos",
       "observedAt": "2026-11-30T11:53:05.385Z",
