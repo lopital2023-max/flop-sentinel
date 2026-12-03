@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "type": "flop-sentinel-proof-discovery",
-  "generatedAt": "2026-12-01T19:33:49.028Z",
+  "generatedAt": "2026-12-03T00:42:11.464Z",
   "manifestIndex": "evidence/manifests/index.json",
   "attestationIndex": "evidence/attestations/index.json",
   "latest": {
     "manifest": {
-      "sequence": 93,
-      "hash": "fee3c17ac596ce75aa482c6b8b3bfc74ed6a8a9349fbd051e0b060797f5b0690",
-      "path": "evidence/manifests/000093-fee3c17ac596ce75aa482c6b8b3bfc74ed6a8a9349fbd051e0b060797f5b0690.json",
-      "observedAt": "2026-12-01T19:33:47.000Z",
-      "createdAt": "2026-12-01T19:33:48.434Z",
-      "previousManifestHash": "8add79ec834090a48ef092f7a8fb8f31ea56d29b4a16f5315390992b9e357519",
+      "sequence": 94,
+      "hash": "518111b5b6021cce2edb82b8a15d40cb987a3583bf3f045582ee19992f4f4559",
+      "path": "evidence/manifests/000094-518111b5b6021cce2edb82b8a15d40cb987a3583bf3f045582ee19992f4f4559.json",
+      "observedAt": "2026-12-03T00:42:10.298Z",
+      "createdAt": "2026-12-03T00:42:11.138Z",
+      "previousManifestHash": "fee3c17ac596ce75aa482c6b8b3bfc74ed6a8a9349fbd051e0b060797f5b0690",
       "sourceCount": 4,
       "artifactCount": 4
     },
@@ -29,10 +29,10 @@
   },
   "verification": {
     "ok": true,
-    "manifestCount": 93,
+    "manifestCount": 94,
     "attestationCount": 2,
-    "snapshotReferences": 372,
-    "artifactReferences": 372,
+    "snapshotReferences": 376,
+    "artifactReferences": 376,
     "latestManifestReviewed": false
   },
   "limitation": "Reviewed source-provenance checkpoint; not FLOP endorsement, reward eligibility, or on-chain proof."
