@@ -761,6 +761,14 @@
       "observedAt": "2026-12-04T03:19:53.390Z",
       "createdAt": "2026-12-04T03:19:54.393Z",
       "previousManifestHash": "518111b5b6021cce2edb82b8a15d40cb987a3583bf3f045582ee19992f4f4559"
+    },
+    {
+      "sequence": 96,
+      "hash": "b9edd87541546259838c8982cb0b1e58dc7d2a969d36aa3144c0440218590ef6",
+      "path": "evidence/manifests/000096-b9edd87541546259838c8982cb0b1e58dc7d2a969d36aa3144c0440218590ef6.json",
+      "observedAt": "2026-12-05T10:54:36.481Z",
+      "createdAt": "2026-12-05T10:54:38.023Z",
+      "previousManifestHash": "3b9109b1f13a2c1f01f9e8525ebf673f7caf5f77089260f1c187401a757b835c"
     }
   ]
 }
