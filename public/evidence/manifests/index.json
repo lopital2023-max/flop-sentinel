@@ -777,6 +777,14 @@
       "observedAt": "2026-12-06T10:34:12.203Z",
       "createdAt": "2026-12-06T10:34:13.294Z",
       "previousManifestHash": "b9edd87541546259838c8982cb0b1e58dc7d2a969d36aa3144c0440218590ef6"
+    },
+    {
+      "sequence": 98,
+      "hash": "0c713ec3a1270c9ede3a9565e232fa080bcbe7a36cda7bae56a6d411479abfe9",
+      "path": "evidence/manifests/000098-0c713ec3a1270c9ede3a9565e232fa080bcbe7a36cda7bae56a6d411479abfe9.json",
+      "observedAt": "2026-12-07T11:45:36.000Z",
+      "createdAt": "2026-12-07T11:45:37.010Z",
+      "previousManifestHash": "cb1a0b0dba3af20b652588a0104f19e0438455f5d8b4ec2e061d3f0dc8ba33d2"
     }
   ]
 }
