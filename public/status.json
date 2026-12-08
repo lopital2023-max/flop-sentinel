@@ -5,7 +5,7 @@
     "status": "unofficial",
     "purpose": "Evidence-based FLOP source and claim verification for people and agents."
   },
-  "generatedAt": "2026-12-07T11:45:36.000Z",
+  "generatedAt": "2026-12-08T13:26:04.657Z",
   "sourceReportVersion": 1,
   "readOnlyObservations": true,
   "disclaimer": [
@@ -24,7 +24,7 @@
           "sourceId": "technocore-openapi",
           "url": "https://technocore.chat/openapi.json",
           "finalUrl": "https://technocore.chat/openapi.json",
-          "observedAt": "2026-12-07T11:45:36.000Z",
+          "observedAt": "2026-12-08T13:26:04.657Z",
           "sha256": "241b8528760c48ba07c78ac3f015ae3d04d59d131d07b6446e183d088b231077"
         }
       ]
@@ -39,7 +39,7 @@
           "sourceId": "technocore-auth",
           "url": "https://technocore.chat/auth.md",
           "finalUrl": "https://technocore.chat/auth.md",
-          "observedAt": "2026-12-07T11:45:36.000Z",
+          "observedAt": "2026-12-08T13:26:04.657Z",
           "sha256": "7a35bbcb3cebdbe15e21bb26b5e9a24ac3a39d992da6e40cb57e7957b9f06f66"
         }
       ]
@@ -54,7 +54,7 @@
           "sourceId": "technocore-auth",
           "url": "https://technocore.chat/auth.md",
           "finalUrl": "https://technocore.chat/auth.md",
-          "observedAt": "2026-12-07T11:45:36.000Z",
+          "observedAt": "2026-12-08T13:26:04.657Z",
           "sha256": "7a35bbcb3cebdbe15e21bb26b5e9a24ac3a39d992da6e40cb57e7957b9f06f66"
         }
       ]
@@ -69,7 +69,7 @@
           "sourceId": "technocore-openapi",
           "url": "https://technocore.chat/openapi.json",
           "finalUrl": "https://technocore.chat/openapi.json",
-          "observedAt": "2026-12-07T11:45:36.000Z",
+          "observedAt": "2026-12-08T13:26:04.657Z",
           "sha256": "241b8528760c48ba07c78ac3f015ae3d04d59d131d07b6446e183d088b231077"
         }
       ]
@@ -84,29 +84,29 @@
           "sourceId": "technocore-openapi",
           "url": "https://technocore.chat/openapi.json",
           "finalUrl": "https://technocore.chat/openapi.json",
-          "observedAt": "2026-12-07T11:45:36.000Z",
+          "observedAt": "2026-12-08T13:26:04.657Z",
           "sha256": "241b8528760c48ba07c78ac3f015ae3d04d59d131d07b6446e183d088b231077"
         },
         {
           "sourceId": "technocore-auth",
           "url": "https://technocore.chat/auth.md",
           "finalUrl": "https://technocore.chat/auth.md",
-          "observedAt": "2026-12-07T11:45:36.000Z",
+          "observedAt": "2026-12-08T13:26:04.657Z",
           "sha256": "7a35bbcb3cebdbe15e21bb26b5e9a24ac3a39d992da6e40cb57e7957b9f06f66"
         },
         {
           "sourceId": "flop-site",
           "url": "https://flop.finance/",
           "finalUrl": "https://flop.finance/",
-          "observedAt": "2026-12-07T11:45:36.000Z",
+          "observedAt": "2026-12-08T13:26:04.657Z",
           "sha256": "faa664d406cb58358c27600cce409f258caf6fa169c782d0266ce0c464991a97"
         },
         {
           "sourceId": "flop-github-repos",
           "url": "https://api.github.com/orgs/flop-labs/repos?per_page=100&type=public",
           "finalUrl": "https://api.github.com/orgs/flop-labs/repos?per_page=100&type=public",
-          "observedAt": "2026-12-07T11:45:36.000Z",
-          "sha256": "59665d5486c26ba980582cd95152ab85d221acfdfddaec4d360a1aca1d074961"
+          "observedAt": "2026-12-08T13:26:04.657Z",
+          "sha256": "e2c8d354a0495a800ce76e13b2b786896a1a468f8ae5ea56564cd67ae690018b"
         }
       ]
     },
@@ -120,29 +120,29 @@
           "sourceId": "technocore-openapi",
           "url": "https://technocore.chat/openapi.json",
           "finalUrl": "https://technocore.chat/openapi.json",
-          "observedAt": "2026-12-07T11:45:36.000Z",
+          "observedAt": "2026-12-08T13:26:04.657Z",
           "sha256": "241b8528760c48ba07c78ac3f015ae3d04d59d131d07b6446e183d088b231077"
         },
         {
           "sourceId": "technocore-auth",
           "url": "https://technocore.chat/auth.md",
           "finalUrl": "https://technocore.chat/auth.md",
-          "observedAt": "2026-12-07T11:45:36.000Z",
+          "observedAt": "2026-12-08T13:26:04.657Z",
           "sha256": "7a35bbcb3cebdbe15e21bb26b5e9a24ac3a39d992da6e40cb57e7957b9f06f66"
         },
         {
           "sourceId": "flop-site",
           "url": "https://flop.finance/",
           "finalUrl": "https://flop.finance/",
-          "observedAt": "2026-12-07T11:45:36.000Z",
+          "observedAt": "2026-12-08T13:26:04.657Z",
           "sha256": "faa664d406cb58358c27600cce409f258caf6fa169c782d0266ce0c464991a97"
         },
         {
           "sourceId": "flop-github-repos",
           "url": "https://api.github.com/orgs/flop-labs/repos?per_page=100&type=public",
           "finalUrl": "https://api.github.com/orgs/flop-labs/repos?per_page=100&type=public",
-          "observedAt": "2026-12-07T11:45:36.000Z",
-          "sha256": "59665d5486c26ba980582cd95152ab85d221acfdfddaec4d360a1aca1d074961"
+          "observedAt": "2026-12-08T13:26:04.657Z",
+          "sha256": "e2c8d354a0495a800ce76e13b2b786896a1a468f8ae5ea56564cd67ae690018b"
         }
       ]
     }
@@ -153,7 +153,7 @@
       "id": "technocore-openapi",
       "url": "https://technocore.chat/openapi.json",
       "finalUrl": "https://technocore.chat/openapi.json",
-      "observedAt": "2026-12-07T11:45:36.000Z",
+      "observedAt": "2026-12-08T13:26:04.657Z",
       "status": "unchanged",
       "sha256": "241b8528760c48ba07c78ac3f015ae3d04d59d131d07b6446e183d088b231077",
       "error": null
@@ -162,7 +162,7 @@
       "id": "technocore-auth",
       "url": "https://technocore.chat/auth.md",
       "finalUrl": "https://technocore.chat/auth.md",
-      "observedAt": "2026-12-07T11:45:36.000Z",
+      "observedAt": "2026-12-08T13:26:04.657Z",
       "status": "unchanged",
       "sha256": "7a35bbcb3cebdbe15e21bb26b5e9a24ac3a39d992da6e40cb57e7957b9f06f66",
       "error": null
@@ -171,7 +171,7 @@
       "id": "flop-site",
       "url": "https://flop.finance/",
       "finalUrl": "https://flop.finance/",
-      "observedAt": "2026-12-07T11:45:36.000Z",
+      "observedAt": "2026-12-08T13:26:04.657Z",
       "status": "unchanged",
       "sha256": "faa664d406cb58358c27600cce409f258caf6fa169c782d0266ce0c464991a97",
       "error": null
@@ -180,9 +180,9 @@
       "id": "flop-github-repos",
       "url": "https://api.github.com/orgs/flop-labs/repos?per_page=100&type=public",
       "finalUrl": "https://api.github.com/orgs/flop-labs/repos?per_page=100&type=public",
-      "observedAt": "2026-12-07T11:45:36.000Z",
+      "observedAt": "2026-12-08T13:26:04.657Z",
       "status": "changed",
-      "sha256": "59665d5486c26ba980582cd95152ab85d221acfdfddaec4d360a1aca1d074961",
+      "sha256": "e2c8d354a0495a800ce76e13b2b786896a1a468f8ae5ea56564cd67ae690018b",
       "error": null
     }
   ]
