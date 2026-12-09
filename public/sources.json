@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "type": "flop-sentinel-source-register",
-  "generatedAt": "2026-12-08T13:26:04.657Z",
+  "generatedAt": "2026-12-09T15:04:42.170Z",
   "collectionPolicy": {
     "networkMode": "read-only",
     "allowlistOnly": true,
@@ -16,7 +16,7 @@
       "kind": "openapi",
       "url": "https://technocore.chat/openapi.json",
       "finalUrl": "https://technocore.chat/openapi.json",
-      "observedAt": "2026-12-08T13:26:04.657Z",
+      "observedAt": "2026-12-09T15:04:42.170Z",
       "httpStatus": 200,
       "contentType": "application/json",
       "observationStatus": "unchanged",
@@ -32,7 +32,7 @@
       "kind": "text",
       "url": "https://technocore.chat/auth.md",
       "finalUrl": "https://technocore.chat/auth.md",
-      "observedAt": "2026-12-08T13:26:04.657Z",
+      "observedAt": "2026-12-09T15:04:42.170Z",
       "httpStatus": 200,
       "contentType": "text/plain; charset=utf-8",
       "observationStatus": "unchanged",
@@ -48,7 +48,7 @@
       "kind": "html",
       "url": "https://flop.finance/",
       "finalUrl": "https://flop.finance/",
-      "observedAt": "2026-12-08T13:26:04.657Z",
+      "observedAt": "2026-12-09T15:04:42.170Z",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "observationStatus": "unchanged",
@@ -64,15 +64,15 @@
       "kind": "github-repos",
       "url": "https://api.github.com/orgs/flop-labs/repos?per_page=100&type=public",
       "finalUrl": "https://api.github.com/orgs/flop-labs/repos?per_page=100&type=public",
-      "observedAt": "2026-12-08T13:26:04.657Z",
+      "observedAt": "2026-12-09T15:04:42.170Z",
       "httpStatus": 200,
       "contentType": "application/json; charset=utf-8",
       "observationStatus": "changed",
-      "normalizedSha256": "e2c8d354a0495a800ce76e13b2b786896a1a468f8ae5ea56564cd67ae690018b",
+      "normalizedSha256": "23d87ac7ede024b505270225f3e9750e8cc152a7c56fd0ed247131626c6d7913",
       "raw": {
-        "sha256": "8716c6ba902dc8da4c73f030db8ae47a3408f2446cf7cf870b78242c7b9db9d4",
+        "sha256": "89ace22d8d7df1cb92c136687e5c96ddfb389005de20f23f806504f227cfb1ab",
         "bytes": 44887,
-        "path": "evidence/snapshots/8716c6ba902dc8da4c73f030db8ae47a3408f2446cf7cf870b78242c7b9db9d4.snapshot"
+        "path": "evidence/snapshots/89ace22d8d7df1cb92c136687e5c96ddfb389005de20f23f806504f227cfb1ab.snapshot"
       }
     }
   ],
