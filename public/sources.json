@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "type": "flop-sentinel-source-register",
-  "generatedAt": "2026-12-10T16:58:42.731Z",
+  "generatedAt": "2026-12-11T18:22:55.190Z",
   "collectionPolicy": {
     "networkMode": "read-only",
     "allowlistOnly": true,
@@ -16,7 +16,7 @@
       "kind": "openapi",
       "url": "https://technocore.chat/openapi.json",
       "finalUrl": "https://technocore.chat/openapi.json",
-      "observedAt": "2026-12-10T16:58:42.731Z",
+      "observedAt": "2026-12-11T18:22:55.190Z",
       "httpStatus": 200,
       "contentType": "application/json",
       "observationStatus": "unchanged",
@@ -32,7 +32,7 @@
       "kind": "text",
       "url": "https://technocore.chat/auth.md",
       "finalUrl": "https://technocore.chat/auth.md",
-      "observedAt": "2026-12-10T16:58:42.731Z",
+      "observedAt": "2026-12-11T18:22:55.190Z",
       "httpStatus": 200,
       "contentType": "text/plain; charset=utf-8",
       "observationStatus": "unchanged",
@@ -48,7 +48,7 @@
       "kind": "html",
       "url": "https://flop.finance/",
       "finalUrl": "https://flop.finance/",
-      "observedAt": "2026-12-10T16:58:42.731Z",
+      "observedAt": "2026-12-11T18:22:55.190Z",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "observationStatus": "unchanged",
@@ -64,15 +64,15 @@
       "kind": "github-repos",
       "url": "https://api.github.com/orgs/flop-labs/repos?per_page=100&type=public",
       "finalUrl": "https://api.github.com/orgs/flop-labs/repos?per_page=100&type=public",
-      "observedAt": "2026-12-10T16:58:42.731Z",
+      "observedAt": "2026-12-11T18:22:55.190Z",
       "httpStatus": 200,
       "contentType": "application/json; charset=utf-8",
-      "observationStatus": "unchanged",
-      "normalizedSha256": "23d87ac7ede024b505270225f3e9750e8cc152a7c56fd0ed247131626c6d7913",
+      "observationStatus": "changed",
+      "normalizedSha256": "7cbeef2d8d7752391157acaa69c89ac5ebb1e7211e03e1e18f19accde8f902e4",
       "raw": {
-        "sha256": "e1396d5d90c57bf6281a15efb41311c0d7f9d2a7163dc6f12e3043956465befc",
+        "sha256": "2dca27d9a35a7accd8c8bc967f6b0aa9da83e48bba113ecff513f8be41e545cd",
         "bytes": 44887,
-        "path": "evidence/snapshots/e1396d5d90c57bf6281a15efb41311c0d7f9d2a7163dc6f12e3043956465befc.snapshot"
+        "path": "evidence/snapshots/2dca27d9a35a7accd8c8bc967f6b0aa9da83e48bba113ecff513f8be41e545cd.snapshot"
       }
     }
   ],

@@ -809,6 +809,14 @@
       "observedAt": "2026-12-10T16:58:42.731Z",
       "createdAt": "2026-12-10T16:58:44.042Z",
       "previousManifestHash": "e2868eab97f55c4892f8263a20ba3cdc72c06c0173444dbfd996cfe4d2560df5"
+    },
+    {
+      "sequence": 102,
+      "hash": "27db572aa89c04ebc80bc8f25192c4272d6aac76cafbf11bd8d3680dcaf7a57a",
+      "path": "evidence/manifests/000102-27db572aa89c04ebc80bc8f25192c4272d6aac76cafbf11bd8d3680dcaf7a57a.json",
+      "observedAt": "2026-12-11T18:22:55.190Z",
+      "createdAt": "2026-12-11T18:22:56.286Z",
+      "previousManifestHash": "19be8291b06b67d57f10f3d49a753fafbee91b66ce867c42ed10e32f68613df3"
     }
   ]
 }
