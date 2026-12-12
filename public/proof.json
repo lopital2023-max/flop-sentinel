@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "type": "flop-sentinel-proof-discovery",
-  "generatedAt": "2026-12-11T18:22:56.897Z",
+  "generatedAt": "2026-12-12T17:01:20.641Z",
   "manifestIndex": "evidence/manifests/index.json",
   "attestationIndex": "evidence/attestations/index.json",
   "latest": {
     "manifest": {
-      "sequence": 102,
-      "hash": "27db572aa89c04ebc80bc8f25192c4272d6aac76cafbf11bd8d3680dcaf7a57a",
-      "path": "evidence/manifests/000102-27db572aa89c04ebc80bc8f25192c4272d6aac76cafbf11bd8d3680dcaf7a57a.json",
-      "observedAt": "2026-12-11T18:22:55.190Z",
-      "createdAt": "2026-12-11T18:22:56.286Z",
-      "previousManifestHash": "19be8291b06b67d57f10f3d49a753fafbee91b66ce867c42ed10e32f68613df3",
+      "sequence": 103,
+      "hash": "cceb5e591fce7ee49df73a50c98e465c6d8ff5ee7131e7705c77e2b245b6f456",
+      "path": "evidence/manifests/000103-cceb5e591fce7ee49df73a50c98e465c6d8ff5ee7131e7705c77e2b245b6f456.json",
+      "observedAt": "2026-12-12T17:01:18.855Z",
+      "createdAt": "2026-12-12T17:01:20.014Z",
+      "previousManifestHash": "27db572aa89c04ebc80bc8f25192c4272d6aac76cafbf11bd8d3680dcaf7a57a",
       "sourceCount": 4,
       "artifactCount": 4
     },
@@ -29,10 +29,10 @@
   },
   "verification": {
     "ok": true,
-    "manifestCount": 102,
+    "manifestCount": 103,
     "attestationCount": 2,
-    "snapshotReferences": 408,
-    "artifactReferences": 408,
+    "snapshotReferences": 412,
+    "artifactReferences": 412,
     "latestManifestReviewed": false
   },
   "limitation": "Reviewed source-provenance checkpoint; not FLOP endorsement, reward eligibility, or on-chain proof."
