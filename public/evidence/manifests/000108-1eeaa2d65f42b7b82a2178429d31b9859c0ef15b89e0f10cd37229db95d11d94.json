@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "type": "flop-sentinel-observation-manifest",
+  "sequence": 108,
+  "observedAt": "2026-12-17T08:36:30.854Z",
+  "createdAt": "2026-12-17T08:36:31.873Z",
+  "previousManifestHash": "2ed86c5e8c6f3c685c0a68e1f7373b435660b494de16bc8e5af97adc38d38d67",
+  "collector": {
+    "name": "flop-local-agent-toolkit",
+    "evidenceFormatVersion": 1
+  },
+  "sources": [
+    {
+      "sourceId": "technocore-openapi",
+      "kind": "openapi",
+      "url": "https://technocore.chat/openapi.json",
+      "finalUrl": "https://technocore.chat/openapi.json",
+      "httpStatus": 200,
+      "contentType": "application/json",
+      "raw": {
+        "path": "evidence/snapshots/874e680e0fcbc10eb095f5a132567b866d414ff5d88651e8d5bf51f3ec0824d9.snapshot",
+        "sha256": "874e680e0fcbc10eb095f5a132567b866d414ff5d88651e8d5bf51f3ec0824d9",
+        "bytes": 77534
+      },
+      "normalizedSha256": "241b8528760c48ba07c78ac3f015ae3d04d59d131d07b6446e183d088b231077"
+    },
+    {
+      "sourceId": "technocore-auth",
+      "kind": "text",
+      "url": "https://technocore.chat/auth.md",
+      "finalUrl": "https://technocore.chat/auth.md",
+      "httpStatus": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "raw": {
+        "path": "evidence/snapshots/ae4c61d5d6d4b13ec24467a1a66f139c132e039a7180790a914587d642534ddb.snapshot",
+        "sha256": "ae4c61d5d6d4b13ec24467a1a66f139c132e039a7180790a914587d642534ddb",
+        "bytes": 5200
+      },
+      "normalizedSha256": "7a35bbcb3cebdbe15e21bb26b5e9a24ac3a39d992da6e40cb57e7957b9f06f66"
+    },
+    {
+      "sourceId": "flop-site",
+      "kind": "html",
+      "url": "https://flop.finance/",
+      "finalUrl": "https://flop.finance/",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "raw": {
+        "path": "evidence/snapshots/9d0baa1a4dfd2b7a6922694d8c1ad633ee1a36f58f2959127d477e373ee63c60.snapshot",
+        "sha256": "9d0baa1a4dfd2b7a6922694d8c1ad633ee1a36f58f2959127d477e373ee63c60",
+        "bytes": 18629
+      },
+      "normalizedSha256": "faa664d406cb58358c27600cce409f258caf6fa169c782d0266ce0c464991a97"
+    },
+    {
+      "sourceId": "flop-github-repos",
+      "kind": "github-repos",
+      "url": "https://api.github.com/orgs/flop-labs/repos?per_page=100&type=public",
+      "finalUrl": "https://api.github.com/orgs/flop-labs/repos?per_page=100&type=public",
+      "httpStatus": 200,
+      "contentType": "application/json; charset=utf-8",
+      "raw": {
+        "path": "evidence/snapshots/345b79eb3c57f394f949f518dfa60df5479c56470d6c49e128604ce7678605f3.snapshot",
+        "sha256": "345b79eb3c57f394f949f518dfa60df5479c56470d6c49e128604ce7678605f3",
+        "bytes": 44887
+      },
+      "normalizedSha256": "24b009717aaf02453e343138dc6782c1d4c28937b35b149661f6fd5fce505e48"
+    }
+  ],
+  "artifacts": {
+    "status": {
+      "path": "evidence/artifacts/c3306877c9900b760ff6276ce3b907bec7c4c53c295bd51224d44ce7fbeca32d.json",
+      "sha256": "c3306877c9900b760ff6276ce3b907bec7c4c53c295bd51224d44ce7fbeca32d",
+      "bytes": 7513
+    },
+    "changes": {
+      "path": "evidence/artifacts/71b03c219ccbd4af0910bb2d32e11d5de5c3d3c24aa55e0a35d2f2475230983a.json",
+      "sha256": "71b03c219ccbd4af0910bb2d32e11d5de5c3d3c24aa55e0a35d2f2475230983a",
+      "bytes": 33755
+    },
+    "trustRoots": {
+      "path": "evidence/artifacts/512cd4750f8f27ec7c5b67d498fc88db2b9bce8b4bb5a280b9b74badb2c3120f.json",
+      "sha256": "512cd4750f8f27ec7c5b67d498fc88db2b9bce8b4bb5a280b9b74badb2c3120f",
+      "bytes": 1263
+    },
+    "monitorReport": {
+      "path": "evidence/artifacts/f568c2cbcfe562f0de1a77448a6992d5cde6091cf143615d8aae80878009d0d4.json",
+      "sha256": "f568c2cbcfe562f0de1a77448a6992d5cde6091cf143615d8aae80878009d0d4",
+      "bytes": 7414
+    }
+  }
+}
