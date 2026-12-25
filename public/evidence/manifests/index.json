@@ -913,6 +913,14 @@
       "observedAt": "2026-12-23T08:54:14.672Z",
       "createdAt": "2026-12-23T08:54:15.902Z",
       "previousManifestHash": "060cf2ad5ed20d5a5be11a90f42e2122178c5af6ae2575dd1dfd3b39c56fdf97"
+    },
+    {
+      "sequence": 115,
+      "hash": "b733a3da57c948fc20186a52cc86ac7b103cd70a774b602169afc4c0e21b51e4",
+      "path": "evidence/manifests/000115-b733a3da57c948fc20186a52cc86ac7b103cd70a774b602169afc4c0e21b51e4.json",
+      "observedAt": "2026-12-25T09:12:19.953Z",
+      "createdAt": "2026-12-25T09:12:20.957Z",
+      "previousManifestHash": "77bb378b3644dc2627e3383e0e209e83adb423ead7a0d241513a3570168447ec"
     }
   ]
 }
