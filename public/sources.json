@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "type": "flop-sentinel-source-register",
-  "generatedAt": "2026-12-25T09:12:19.953Z",
+  "generatedAt": "2026-12-26T08:48:19.213Z",
   "collectionPolicy": {
     "networkMode": "read-only",
     "allowlistOnly": true,
@@ -16,7 +16,7 @@
       "kind": "openapi",
       "url": "https://technocore.chat/openapi.json",
       "finalUrl": "https://technocore.chat/openapi.json",
-      "observedAt": "2026-12-25T09:12:19.953Z",
+      "observedAt": "2026-12-26T08:48:19.213Z",
       "httpStatus": 200,
       "contentType": "application/json",
       "observationStatus": "unchanged",
@@ -32,7 +32,7 @@
       "kind": "text",
       "url": "https://technocore.chat/auth.md",
       "finalUrl": "https://technocore.chat/auth.md",
-      "observedAt": "2026-12-25T09:12:19.953Z",
+      "observedAt": "2026-12-26T08:48:19.213Z",
       "httpStatus": 200,
       "contentType": "text/plain; charset=utf-8",
       "observationStatus": "unchanged",
@@ -48,15 +48,15 @@
       "kind": "html",
       "url": "https://flop.finance/",
       "finalUrl": "https://flop.finance/",
-      "observedAt": "2026-12-25T09:12:19.953Z",
+      "observedAt": "2026-12-26T08:48:19.213Z",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
       "observationStatus": "unchanged",
       "normalizedSha256": "faa664d406cb58358c27600cce409f258caf6fa169c782d0266ce0c464991a97",
       "raw": {
-        "sha256": "d68e424c1699cea881ab21a78fa67aec4dee9e6a8fe1d24853c365941a7ff81a",
+        "sha256": "b378df7d89e42636eda78ba66e2fb4e1b6dcf8c08abf9f535acf5724c579edc7",
         "bytes": 18629,
-        "path": "evidence/snapshots/d68e424c1699cea881ab21a78fa67aec4dee9e6a8fe1d24853c365941a7ff81a.snapshot"
+        "path": "evidence/snapshots/b378df7d89e42636eda78ba66e2fb4e1b6dcf8c08abf9f535acf5724c579edc7.snapshot"
       }
     },
     {
@@ -64,15 +64,15 @@
       "kind": "github-repos",
       "url": "https://api.github.com/orgs/flop-labs/repos?per_page=100&type=public",
       "finalUrl": "https://api.github.com/orgs/flop-labs/repos?per_page=100&type=public",
-      "observedAt": "2026-12-25T09:12:19.953Z",
+      "observedAt": "2026-12-26T08:48:19.213Z",
       "httpStatus": 200,
       "contentType": "application/json; charset=utf-8",
       "observationStatus": "changed",
-      "normalizedSha256": "5862e3611c2d0c3812b0f6dbf3c083a326b2328cb453408a20b16da2be51e718",
+      "normalizedSha256": "2d3676828c94701f14bc2cbe42572fc68b47daff2ba22ca919d63355728f95b4",
       "raw": {
-        "sha256": "2ed1a65c550b481b1471b314145cb3cc84d4ea582d5b358512c26d65064a0a11",
+        "sha256": "6aca209896b0b0215408f45c427a00ece9bb6cabcfa88bca46a403977e6cef0b",
         "bytes": 44887,
-        "path": "evidence/snapshots/2ed1a65c550b481b1471b314145cb3cc84d4ea582d5b358512c26d65064a0a11.snapshot"
+        "path": "evidence/snapshots/6aca209896b0b0215408f45c427a00ece9bb6cabcfa88bca46a403977e6cef0b.snapshot"
       }
     }
   ],
